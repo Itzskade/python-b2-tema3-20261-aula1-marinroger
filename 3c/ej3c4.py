@@ -29,7 +29,6 @@ def apply_discount(price: float, discount: float) -> float:
     applied = price - (price * discount / 100)
     return applied
 
-
 vip_discount = partial(apply_discount, discount=20)
 new_customer_discount = partial(apply_discount, discount=10)
 
